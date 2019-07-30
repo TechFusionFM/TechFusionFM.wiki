@@ -1,3 +1,3 @@
 - Production Guidelines
-   - [简体中文]()
+   - [简体中文](https://github.com/TechFusionFM/TechFusionFM/wiki/制作准则)
    - [English](https://github.com/TechFusionFM/TechFusionFM/wiki/Production-Guidelines)
